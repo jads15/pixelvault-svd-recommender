@@ -62,7 +62,7 @@ $$R_k = U_k \Sigma_k V_k^T$$
 
 **Predição do rating:**
 
-$$\hat{r}_{u,j} = \operatorname{clip}\Big(\mu_u + (U_k \Sigma_k)_{u,:} \cdot (V_k^T)_{:,j},\; r_{\min},\; r_{\max}\Big)$$
+$$\hat{r}_{u,j} = \mathrm{clip}\Big(\mu_u + (U_k \Sigma_k)_{u,:} \cdot (V_k^T)_{:,j},\; r_{\min},\; r_{\max}\Big)$$
 
 **Variância explicada acumulada:**
 
