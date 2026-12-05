@@ -1,3 +1,5 @@
+from pathlib import Path
+from fastapi.responses import FileResponse
 """API REST FastAPI para recomendacoes colaborativas via SVD."""
 
 
@@ -225,5 +227,9 @@ def create_app() -> FastAPI:
             active_k=int(state.model.s_k_.shape[0] if state.model.s_k_ is not None else state.model.k),
             explained_variance=float(state.model.explained_variance),
         )
+
+    @app.get("/", include_in_schema=False)
+    def serve_frontend():
+        return FileResponse(Path(__file__).resolve().parents[2] / "index.html")
 
     return app

@@ -82,12 +82,18 @@
 
     function cardTemplate(game, extraBadge = "") {
       const id = game.id ?? game.game_id;
-      const img = game.background_image || "https://placehold.co/600x340/1e293b/94a3b8?text=Sem+Capa";
+      const img = game.background_image || game.image_url || game.image || game.cover || game.thumbnail || "";
+      const titleSafe = (game.title || `Jogo #${id}`).replace(/'/g, "");
+      const mediaBlock = img
+        ? `<img src="${img}" alt="${titleSafe}" onerror="this.style.display='none'" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />`
+        : `<div class="w-full h-full bg-gradient-to-br from-slate-800 via-slate-900 to-emerald-950 flex items-center justify-center p-4 text-center">
+             <span class="text-sm font-bold text-slate-300 line-clamp-2">${titleSafe}</span>
+           </div>`;
       return `
-        <div onclick="loadSimilar(${id}, '${(game.title || 'Jogo #' + id).replace(/'/g, "")}')"
+        <div onclick="loadSimilar(${id}, '${titleSafe}')"
           class="cursor-pointer group bg-slate-900 border border-slate-800 hover:border-emerald-500/60 rounded-xl overflow-hidden transition flex flex-col">
-          <div class="relative h-40 bg-slate-800 overflow-hidden">
-            <img src="${img}" alt="${game.title || id}" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
+          <div class="relative h-36 bg-slate-800 overflow-hidden">
+            ${mediaBlock}
             ${extraBadge}
           </div>
           <div class="p-4 flex-1 flex flex-col justify-between space-y-3">
