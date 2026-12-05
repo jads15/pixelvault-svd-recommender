@@ -12,11 +12,10 @@
 </head>
 <body class="bg-slate-950 text-slate-100 min-h-screen flex flex-col selection:bg-emerald-500/30 selection:text-emerald-200">
 
-  <!-- Navbar -->
   <header class="border-b border-slate-800/80 bg-slate-900/90 sticky top-0 z-20 backdrop-blur-md">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 py-4 flex flex-wrap items-center justify-between gap-4">
       <div class="flex items-center gap-3">
-        <div class="w-9 h-9 rounded-lg bg-gradient-to-br from-emerald-500 to-teal-700 flex items-center justify-center font-bold text-slate-950 shadow-lg shadow-emerald-950/50">
+        <div class="w-9 h-9 rounded-lg bg-gradient-to-br from-emerald-500 to-teal-700 flex items-center justify-center font-bold text-slate-950 shadow-lg">
           PV
         </div>
         <div>
@@ -41,7 +40,6 @@
 
     <!-- Painel de Controles -->
     <section class="grid lg:grid-cols-12 gap-4 bg-slate-900/70 p-5 rounded-2xl border border-slate-800 shadow-xl">
-      <!-- Busca por Usuário (SVD) -->
       <div class="lg:col-span-5 space-y-2">
         <label class="block text-xs font-semibold uppercase tracking-wider text-emerald-400">
           1. Recomendação Personalizada (Usuário)
@@ -51,14 +49,13 @@
             onkeydown="if(event.key==='Enter') loadUserRecs()"
             class="w-full bg-slate-950 border border-slate-700 rounded-xl px-3.5 py-2.5 text-sm text-white focus:outline-none focus:border-emerald-500 transition" />
           <button onclick="loadUserRecs()"
-            class="bg-emerald-600 hover:bg-emerald-500 active:scale-[0.99] text-white px-5 py-2.5 rounded-xl text-sm font-semibold transition shrink-0 shadow-lg shadow-emerald-950/40">
+            class="bg-emerald-600 hover:bg-emerald-500 active:scale-[0.99] text-white px-5 py-2.5 rounded-xl text-sm font-semibold transition shrink-0 shadow-lg">
             Recomendar
           </button>
         </div>
-        <p class="text-[11px] text-slate-500">Testa predição $\hat{r}_{u,j}$ ou fallback de cold start para IDs novos.</p>
+        <p class="text-[11px] text-slate-500">Calcula notas latentes ou aplica fallback de cold start para novos IDs.</p>
       </div>
 
-      <!-- Filtro de Plataforma -->
       <div class="lg:col-span-4 space-y-2">
         <label class="block text-xs font-semibold uppercase tracking-wider text-indigo-400">
           2. Filtrar Catálogo por Plataforma
@@ -81,7 +78,6 @@
         </div>
       </div>
 
-      <!-- Limite de Itens -->
       <div class="lg:col-span-3 space-y-2">
         <label class="block text-xs font-semibold uppercase tracking-wider text-slate-400">
           3. Quantidade no Catálogo
@@ -91,13 +87,14 @@
           <option value="12" selected>12 jogos</option>
           <option value="24">24 jogos</option>
           <option value="48">48 jogos</option>
+          <option value="120">Todos (120 jogos)</option>
         </select>
         <p class="text-[11px] text-slate-500">Clique em qualquer card para ver similares.</p>
       </div>
     </section>
 
-    <!-- Seção de Resultados SVD (Recomendações ou Similares) -->
-    <section id="highlightSection" class="hidden space-y-4 bg-slate-900/40 p-6 rounded-2xl border border-slate-800">
+    <!-- Seção de Resultados SVD -->
+    <section id="highlightSection" class="hidden space-y-4 bg-slate-900/50 p-6 rounded-2xl border border-slate-800 shadow-2xl">
       <div class="flex items-center justify-between gap-4 border-b border-slate-800 pb-3">
         <div>
           <span id="highlightSubtitle" class="text-[11px] uppercase tracking-wider font-semibold text-emerald-400">Motor SVD</span>
@@ -108,7 +105,7 @@
           ✕ Fechar
         </button>
       </div>
-      <div id="highlightGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4"></div>
+      <div id="highlightGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5"></div>
     </section>
 
     <!-- Catálogo Principal -->
@@ -116,7 +113,7 @@
       <div class="flex items-center justify-between">
         <div>
           <h2 class="text-lg font-bold text-white">Catálogo de Jogos</h2>
-          <p class="text-xs text-slate-400">Selecione um título abaixo para calcular a similaridade de cosseno no espaço latente $V_k$</p>
+          <p class="text-xs text-slate-400">Clique em um jogo para encontrar os vizinhos mais próximos no espaço latente</p>
         </div>
         <span id="catalogCount" class="text-xs text-slate-400 bg-slate-900 px-3 py-1 rounded-full border border-slate-800"></span>
       </div>
@@ -136,8 +133,7 @@
       "from-emerald-900/80 via-slate-900 to-slate-950",
       "from-indigo-900/80 via-slate-900 to-slate-950",
       "from-cyan-900/80 via-slate-900 to-slate-950",
-      "from-violet-900/80 via-slate-900 to-slate-950",
-      "from-teal-900/80 via-slate-900 to-slate-950"
+      "from-violet-900/80 via-slate-900 to-slate-950"
     ];
 
     async function checkHealth() {
@@ -170,19 +166,19 @@
     }
 
     function buildCard(game, badgeHtml = "") {
-      const id = game.id ?? game.game_id;
+      const id = Number(game.id ?? game.game_id);
       const rawTitle = game.title || game.name || `Jogo #${id}`;
       const titleSafe = escapeHtml(rawTitle);
       const titleJs = rawTitle.replace(/\\/g, "\\\\").replace(/'/g, "\\'");
-      const img = game.background_image || game.image_url || game.image || game.cover || game.thumbnail || "";
-      const gradient = GRADIENTS[Number(id || 0) % GRADIENTS.length];
+      const img = game.background_image || game.image_url || "";
+      const gradient = GRADIENTS[id % GRADIENTS.length];
       const platforms = Array.isArray(game.platforms)
         ? game.platforms.slice(0, 3).join(", ")
-        : (game.platforms || "");
+        : String(game.platforms || "").split("|").slice(0, 3).join(", ");
 
       const coverHtml = img
-        ? `<img src="${escapeHtml(img)}" alt="${titleSafe}"
-             onerror="this.parentElement.innerHTML='<div class=\\'w-full h-full bg-gradient-to-br ${gradient} flex items-center justify-center p-4 text-center\\'><span class=\\'text-sm font-bold text-slate-200 line-clamp-2\\'>${titleSafe}</span></div>'"
+        ? `<img src="${escapeHtml(img)}" alt="${titleSafe}" loading="lazy"
+             onerror="this.parentElement.innerHTML='<div class=\'w-full h-full bg-gradient-to-br ${gradient} flex items-center justify-center p-4 text-center\'><span class=\'text-sm font-bold text-slate-200 line-clamp-2\'>${titleSafe}</span></div>'"
              class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />`
         : `<div class="w-full h-full bg-gradient-to-br ${gradient} flex flex-col items-center justify-center p-4 text-center">
              <span class="text-[10px] uppercase tracking-widest text-slate-400 mb-1">ID #${id}</span>
@@ -192,7 +188,7 @@
       return `
         <article onclick="loadSimilar(${id}, '${titleJs}')"
           class="cursor-pointer group bg-slate-900 border border-slate-800 hover:border-emerald-500/70 rounded-xl overflow-hidden transition-all duration-200 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-emerald-950/20 flex flex-col">
-          <div class="relative h-36 bg-slate-950 overflow-hidden border-b border-slate-800/80">
+          <div class="relative h-40 bg-slate-950 overflow-hidden border-b border-slate-800/80">
             ${coverHtml}
             ${badgeHtml}
           </div>
@@ -263,7 +259,7 @@
             return buildCard(g, badge);
           }).join("");
         } else {
-          grid.innerHTML = `<p class="text-sm text-slate-400 col-span-full">Nenhuma recomendação retornada para este ID (usuário sem histórico ou inexistente).</p>`;
+          grid.innerHTML = `<p class="text-sm text-slate-400 col-span-full">Nenhuma recomendação retornada para este ID.</p>`;
         }
       } catch {
         grid.innerHTML = `<p class="text-sm text-rose-400 col-span-full">Falha ao consultar recomendações do usuário.</p>`;

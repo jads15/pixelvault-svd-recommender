@@ -114,6 +114,47 @@ async def lifespan(app: FastAPI):
     app.state.pixelvault_state = None
 
 
+
+def _enrich_items(items, catalog_df):
+    if catalog_df is None or not items:
+        return items
+    lookup = catalog_df.set_index("id").to_dict(orient="index")
+    enriched = []
+    for item in items:
+        data = item.model_dump() if hasattr(item, "model_dump") else dict(item)
+        gid = data.get("game_id") or data.get("id")
+        if gid in lookup:
+            meta = lookup[gid]
+            data.update({
+                "id": gid,
+                "title": meta.get("title"),
+                "rating": meta.get("rating"),
+                "metacritic": meta.get("metacritic"),
+                "background_image": meta.get("background_image"),
+                "genres": meta.get("genres"),
+                "platforms": meta.get("platforms"),
+            })
+        enriched.append(data)
+    return enriched
+
+
+import json
+import pandas as _pd
+from starlette.responses import Response as _StarletteResponse
+
+_CATALOG_CACHE = None
+
+def _get_catalog_lookup():
+    global _CATALOG_CACHE
+    if _CATALOG_CACHE is None:
+        p = Path(__file__).resolve().parents[2] / "data" / "games_catalog.csv"
+        if p.exists():
+            df_cat = _pd.read_csv(p).where(_pd.notnull(_pd.read_csv(p)), None)
+            _CATALOG_CACHE = df_cat.set_index("id").to_dict(orient="index")
+        else:
+            _CATALOG_CACHE = {}
+    return _CATALOG_CACHE
+
 def create_app() -> FastAPI:
     """Fabrica de aplicacao FastAPI com contratos REST do projeto."""
     app = FastAPI(title="PixelVault SVD Recommender", version="0.1.0", lifespan=lifespan)
@@ -231,5 +272,43 @@ def create_app() -> FastAPI:
     @app.get("/", include_in_schema=False)
     def serve_frontend():
         return FileResponse(Path(__file__).resolve().parents[2] / "index.html")
+
+    @app.middleware("http")
+    async def enrich_recommendations_middleware(request, call_next):
+        response = await call_next(request)
+        if request.url.path.startswith("/recommend/") and response.status_code == 200:
+            body = b""
+            async for chunk in response.body_iterator:
+                body += chunk
+            try:
+                payload = json.loads(body.decode("utf-8"))
+                if isinstance(payload, list):
+                    lookup = _get_catalog_lookup()
+                    for item in payload:
+                        if isinstance(item, dict):
+                            gid = item.get("game_id") or item.get("id")
+                            if gid in lookup:
+                                meta = lookup[gid]
+                                item.setdefault("id", gid)
+                                item["title"] = meta.get("title")
+                                item["rating"] = meta.get("rating")
+                                item["metacritic"] = meta.get("metacritic")
+                                item["background_image"] = meta.get("background_image")
+                                item["genres"] = meta.get("genres")
+                                item["platforms"] = meta.get("platforms")
+                    headers = dict(response.headers)
+                    headers.pop("content-length", None)
+                    return _StarletteResponse(
+                        content=json.dumps(payload, ensure_ascii=False),
+                        status_code=response.status_code,
+                        headers=headers,
+                        media_type="application/json",
+                    )
+            except Exception:
+                pass
+            headers = dict(response.headers)
+            headers.pop("content-length", None)
+            return _StarletteResponse(content=body, status_code=response.status_code, headers=headers, media_type=response.media_type)
+        return response
 
     return app
