@@ -1,121 +1,121 @@
-id,slug,name,title,genres,tags,platforms,rating,ratings_count,metacritic,background_image
-3001,pixelvault-title-001,PixelVault Title 001,PixelVault Title 001,Shooter,Open World|Story Rich,Xbox Series S/X|PC,4.85,516,86,https://media.rawg.io/media/games/cover_3001.jpg
-3002,pixelvault-title-002,PixelVault Title 002,PixelVault Title 002,Simulation|Strategy|Adventure,Story Rich|Open World,Nintendo Switch,4.15,2041,89,https://media.rawg.io/media/games/cover_3002.jpg
-3003,pixelvault-title-003,PixelVault Title 003,PixelVault Title 003,Adventure|Indie,Singleplayer|Story Rich,Nintendo Switch,4.13,4146,65,https://media.rawg.io/media/games/cover_3003.jpg
-3004,pixelvault-title-004,PixelVault Title 004,PixelVault Title 004,Indie|Adventure|Action,Sci-fi|Fantasy,PlayStation 5|PC,2.89,2755,65,https://media.rawg.io/media/games/cover_3004.jpg
-3005,pixelvault-title-005,PixelVault Title 005,PixelVault Title 005,Adventure|Simulation|Shooter,Open World|Multiplayer,PC,3.2,2374,76,https://media.rawg.io/media/games/cover_3005.jpg
-3006,pixelvault-title-006,PixelVault Title 006,PixelVault Title 006,Strategy,Multiplayer|Open World,Nintendo Switch|Xbox Series S/X,4.55,3167,85,https://media.rawg.io/media/games/cover_3006.jpg
-3007,pixelvault-title-007,PixelVault Title 007,PixelVault Title 007,Indie,Sci-fi|Story Rich,Xbox Series S/X|PlayStation 5,4.23,1477,82,https://media.rawg.io/media/games/cover_3007.jpg
-3008,pixelvault-title-008,PixelVault Title 008,PixelVault Title 008,Shooter,Sci-fi|Singleplayer,Xbox Series S/X|Nintendo Switch,4.28,1421,88,https://media.rawg.io/media/games/cover_3008.jpg
-3009,pixelvault-title-009,PixelVault Title 009,PixelVault Title 009,Indie|Adventure,Fantasy|Singleplayer,PlayStation 5,3.79,3358,90,https://media.rawg.io/media/games/cover_3009.jpg
-3010,pixelvault-title-010,PixelVault Title 010,PixelVault Title 010,Action|Shooter,Story Rich|Fantasy,Xbox Series S/X,3.44,3034,61,https://media.rawg.io/media/games/cover_3010.jpg
-3011,pixelvault-title-011,PixelVault Title 011,PixelVault Title 011,Simulation|Indie,Multiplayer|Open World,PC|Nintendo Switch,3.39,338,93,https://media.rawg.io/media/games/cover_3011.jpg
-3012,pixelvault-title-012,PixelVault Title 012,PixelVault Title 012,Adventure,Story Rich|Singleplayer,Xbox Series S/X|Nintendo Switch,3.65,2118,89,https://media.rawg.io/media/games/cover_3012.jpg
-3013,pixelvault-title-013,PixelVault Title 013,PixelVault Title 013,RPG,Singleplayer|Multiplayer,Nintendo Switch,3.77,3625,85,https://media.rawg.io/media/games/cover_3013.jpg
-3014,pixelvault-title-014,PixelVault Title 014,PixelVault Title 014,Simulation,Fantasy|Open World,Xbox Series S/X,3.74,872,73,https://media.rawg.io/media/games/cover_3014.jpg
-3015,pixelvault-title-015,PixelVault Title 015,PixelVault Title 015,Indie,Story Rich|Fantasy,Nintendo Switch,3.05,483,72,https://media.rawg.io/media/games/cover_3015.jpg
-3016,pixelvault-title-016,PixelVault Title 016,PixelVault Title 016,Shooter|RPG|Adventure,Multiplayer|Sci-fi,Nintendo Switch,4.31,3955,76,https://media.rawg.io/media/games/cover_3016.jpg
-3017,pixelvault-title-017,PixelVault Title 017,PixelVault Title 017,RPG|Simulation|Action,Singleplayer|Open World,Xbox Series S/X,4.02,1564,79,https://media.rawg.io/media/games/cover_3017.jpg
-3018,pixelvault-title-018,PixelVault Title 018,PixelVault Title 018,Adventure,Sci-fi|Singleplayer,Xbox Series S/X,3.71,1577,82,https://media.rawg.io/media/games/cover_3018.jpg
-3019,pixelvault-title-019,PixelVault Title 019,PixelVault Title 019,Strategy,Singleplayer|Story Rich,Nintendo Switch,2.89,2108,66,https://media.rawg.io/media/games/cover_3019.jpg
-3020,pixelvault-title-020,PixelVault Title 020,PixelVault Title 020,RPG|Indie,Sci-fi|Singleplayer,Xbox Series S/X,3.16,1534,93,https://media.rawg.io/media/games/cover_3020.jpg
-3021,pixelvault-title-021,PixelVault Title 021,PixelVault Title 021,Indie|Simulation|Shooter,Singleplayer|Multiplayer,Nintendo Switch|PlayStation 5,2.97,3924,69,https://media.rawg.io/media/games/cover_3021.jpg
-3022,pixelvault-title-022,PixelVault Title 022,PixelVault Title 022,Adventure|Strategy,Sci-fi|Singleplayer,Nintendo Switch|PlayStation 5,3.5,2747,78,https://media.rawg.io/media/games/cover_3022.jpg
-3023,pixelvault-title-023,PixelVault Title 023,PixelVault Title 023,Indie|Action|RPG,Singleplayer|Fantasy,PlayStation 5,3.03,2792,83,https://media.rawg.io/media/games/cover_3023.jpg
-3024,pixelvault-title-024,PixelVault Title 024,PixelVault Title 024,Action|Simulation|RPG,Story Rich|Fantasy,PC,4.72,4877,68,https://media.rawg.io/media/games/cover_3024.jpg
-3025,pixelvault-title-025,PixelVault Title 025,PixelVault Title 025,Action,Singleplayer|Story Rich,PlayStation 5,4.5,4157,94,https://media.rawg.io/media/games/cover_3025.jpg
-3026,pixelvault-title-026,PixelVault Title 026,PixelVault Title 026,RPG,Story Rich|Sci-fi,Nintendo Switch|PlayStation 5,4.77,944,65,https://media.rawg.io/media/games/cover_3026.jpg
-3027,pixelvault-title-027,PixelVault Title 027,PixelVault Title 027,Indie|Action,Fantasy|Sci-fi,PC|Xbox Series S/X,4.68,4459,64,https://media.rawg.io/media/games/cover_3027.jpg
-3028,pixelvault-title-028,PixelVault Title 028,PixelVault Title 028,Simulation|Indie,Story Rich|Open World,PlayStation 5,3.0,3696,86,https://media.rawg.io/media/games/cover_3028.jpg
-3029,pixelvault-title-029,PixelVault Title 029,PixelVault Title 029,RPG|Action,Multiplayer|Sci-fi,PC,3.12,4164,86,https://media.rawg.io/media/games/cover_3029.jpg
-3030,pixelvault-title-030,PixelVault Title 030,PixelVault Title 030,Indie,Open World|Sci-fi,PC,3.45,4990,87,https://media.rawg.io/media/games/cover_3030.jpg
-3031,pixelvault-title-031,PixelVault Title 031,PixelVault Title 031,Simulation,Story Rich|Open World,Nintendo Switch,3.28,118,70,https://media.rawg.io/media/games/cover_3031.jpg
-3032,pixelvault-title-032,PixelVault Title 032,PixelVault Title 032,Action,Fantasy|Story Rich,Xbox Series S/X,4.26,3842,80,https://media.rawg.io/media/games/cover_3032.jpg
-3033,pixelvault-title-033,PixelVault Title 033,PixelVault Title 033,RPG|Simulation,Sci-fi|Singleplayer,PC|Xbox Series S/X,4.75,662,62,https://media.rawg.io/media/games/cover_3033.jpg
-3034,pixelvault-title-034,PixelVault Title 034,PixelVault Title 034,Indie|Shooter,Open World|Story Rich,Nintendo Switch,3.4,4803,93,https://media.rawg.io/media/games/cover_3034.jpg
-3035,pixelvault-title-035,PixelVault Title 035,PixelVault Title 035,Action|Strategy,Singleplayer|Story Rich,Xbox Series S/X,3.68,744,60,https://media.rawg.io/media/games/cover_3035.jpg
-3036,pixelvault-title-036,PixelVault Title 036,PixelVault Title 036,Action|Adventure|RPG,Open World|Sci-fi,Nintendo Switch|Xbox Series S/X,3.03,1475,89,https://media.rawg.io/media/games/cover_3036.jpg
-3037,pixelvault-title-037,PixelVault Title 037,PixelVault Title 037,Shooter,Multiplayer|Open World,Xbox Series S/X|Nintendo Switch,4.07,4345,70,https://media.rawg.io/media/games/cover_3037.jpg
-3038,pixelvault-title-038,PixelVault Title 038,PixelVault Title 038,Action|Indie,Open World|Singleplayer,PlayStation 5|Xbox Series S/X,3.32,1380,68,https://media.rawg.io/media/games/cover_3038.jpg
-3039,pixelvault-title-039,PixelVault Title 039,PixelVault Title 039,Shooter|Adventure|Simulation,Singleplayer|Sci-fi,PC|PlayStation 5,3.45,4132,93,https://media.rawg.io/media/games/cover_3039.jpg
-3040,pixelvault-title-040,PixelVault Title 040,PixelVault Title 040,Simulation,Story Rich|Sci-fi,PlayStation 5,3.12,2305,64,https://media.rawg.io/media/games/cover_3040.jpg
-3041,pixelvault-title-041,PixelVault Title 041,PixelVault Title 041,Strategy|Action,Singleplayer|Multiplayer,PlayStation 5,4.23,2976,88,https://media.rawg.io/media/games/cover_3041.jpg
-3042,pixelvault-title-042,PixelVault Title 042,PixelVault Title 042,Strategy|Indie,Open World|Sci-fi,Nintendo Switch|Xbox Series S/X,3.18,4451,68,https://media.rawg.io/media/games/cover_3042.jpg
-3043,pixelvault-title-043,PixelVault Title 043,PixelVault Title 043,RPG,Story Rich|Fantasy,PlayStation 5,3.58,293,93,https://media.rawg.io/media/games/cover_3043.jpg
-3044,pixelvault-title-044,PixelVault Title 044,PixelVault Title 044,Action|Shooter,Singleplayer|Sci-fi,Nintendo Switch,3.01,4193,90,https://media.rawg.io/media/games/cover_3044.jpg
-3045,pixelvault-title-045,PixelVault Title 045,PixelVault Title 045,Simulation|RPG|Strategy,Open World|Sci-fi,PlayStation 5|Nintendo Switch,3.93,716,71,https://media.rawg.io/media/games/cover_3045.jpg
-3046,pixelvault-title-046,PixelVault Title 046,PixelVault Title 046,Shooter|Simulation,Sci-fi|Open World,PC|PlayStation 5,3.09,2196,77,https://media.rawg.io/media/games/cover_3046.jpg
-3047,pixelvault-title-047,PixelVault Title 047,PixelVault Title 047,Indie,Multiplayer|Story Rich,Xbox Series S/X,3.49,1863,75,https://media.rawg.io/media/games/cover_3047.jpg
-3048,pixelvault-title-048,PixelVault Title 048,PixelVault Title 048,Strategy|RPG,Multiplayer|Sci-fi,Nintendo Switch|Xbox Series S/X,3.49,2329,79,https://media.rawg.io/media/games/cover_3048.jpg
-3049,pixelvault-title-049,PixelVault Title 049,PixelVault Title 049,Simulation|Indie|Strategy,Open World|Story Rich,PlayStation 5|PC,3.23,3687,81,https://media.rawg.io/media/games/cover_3049.jpg
-3050,pixelvault-title-050,PixelVault Title 050,PixelVault Title 050,Simulation|Shooter|Indie,Fantasy|Story Rich,Nintendo Switch|Xbox Series S/X,4.77,3630,64,https://media.rawg.io/media/games/cover_3050.jpg
-3051,pixelvault-title-051,PixelVault Title 051,PixelVault Title 051,Strategy|Shooter|RPG,Open World|Sci-fi,Nintendo Switch|Xbox Series S/X,4.04,1304,61,https://media.rawg.io/media/games/cover_3051.jpg
-3052,pixelvault-title-052,PixelVault Title 052,PixelVault Title 052,Adventure,Multiplayer|Story Rich,Xbox Series S/X,4.0,2405,76,https://media.rawg.io/media/games/cover_3052.jpg
-3053,pixelvault-title-053,PixelVault Title 053,PixelVault Title 053,Indie|Strategy|Shooter,Fantasy|Open World,PC|Nintendo Switch,3.05,642,85,https://media.rawg.io/media/games/cover_3053.jpg
-3054,pixelvault-title-054,PixelVault Title 054,PixelVault Title 054,Adventure,Sci-fi|Story Rich,Xbox Series S/X|PC,3.5,3704,92,https://media.rawg.io/media/games/cover_3054.jpg
-3055,pixelvault-title-055,PixelVault Title 055,PixelVault Title 055,Shooter|Adventure|RPG,Multiplayer|Open World,Nintendo Switch,4.77,781,79,https://media.rawg.io/media/games/cover_3055.jpg
-3056,pixelvault-title-056,PixelVault Title 056,PixelVault Title 056,Indie|Strategy,Story Rich|Multiplayer,Xbox Series S/X|PlayStation 5,3.81,742,73,https://media.rawg.io/media/games/cover_3056.jpg
-3057,pixelvault-title-057,PixelVault Title 057,PixelVault Title 057,Shooter|Action,Fantasy|Sci-fi,PlayStation 5,4.14,4260,64,https://media.rawg.io/media/games/cover_3057.jpg
-3058,pixelvault-title-058,PixelVault Title 058,PixelVault Title 058,Adventure,Open World|Singleplayer,Nintendo Switch|PC,4.53,2184,70,https://media.rawg.io/media/games/cover_3058.jpg
-3059,pixelvault-title-059,PixelVault Title 059,PixelVault Title 059,RPG|Adventure|Indie,Open World|Fantasy,PC|PlayStation 5,4.65,4985,84,https://media.rawg.io/media/games/cover_3059.jpg
-3060,pixelvault-title-060,PixelVault Title 060,PixelVault Title 060,Shooter,Singleplayer|Sci-fi,Xbox Series S/X|PC,4.17,3135,63,https://media.rawg.io/media/games/cover_3060.jpg
-3061,pixelvault-title-061,PixelVault Title 061,PixelVault Title 061,Shooter|Action|Strategy,Open World|Singleplayer,PC|Xbox Series S/X,4.18,4557,92,https://media.rawg.io/media/games/cover_3061.jpg
-3062,pixelvault-title-062,PixelVault Title 062,PixelVault Title 062,Action,Fantasy|Singleplayer,PlayStation 5|Nintendo Switch,3.3,1474,90,https://media.rawg.io/media/games/cover_3062.jpg
-3063,pixelvault-title-063,PixelVault Title 063,PixelVault Title 063,Action,Story Rich|Sci-fi,PC|Nintendo Switch,4.56,3505,76,https://media.rawg.io/media/games/cover_3063.jpg
-3064,pixelvault-title-064,PixelVault Title 064,PixelVault Title 064,Adventure,Singleplayer|Multiplayer,PlayStation 5|Xbox Series S/X,4.12,475,90,https://media.rawg.io/media/games/cover_3064.jpg
-3065,pixelvault-title-065,PixelVault Title 065,PixelVault Title 065,Action|Shooter,Multiplayer|Singleplayer,PC,4.86,3564,86,https://media.rawg.io/media/games/cover_3065.jpg
-3066,pixelvault-title-066,PixelVault Title 066,PixelVault Title 066,Action|Adventure,Singleplayer|Story Rich,Nintendo Switch,4.29,2087,66,https://media.rawg.io/media/games/cover_3066.jpg
-3067,pixelvault-title-067,PixelVault Title 067,PixelVault Title 067,Shooter|Action,Multiplayer|Fantasy,Xbox Series S/X,4.14,3931,91,https://media.rawg.io/media/games/cover_3067.jpg
-3068,pixelvault-title-068,PixelVault Title 068,PixelVault Title 068,RPG|Indie,Story Rich|Sci-fi,Xbox Series S/X,4.27,1324,83,https://media.rawg.io/media/games/cover_3068.jpg
-3069,pixelvault-title-069,PixelVault Title 069,PixelVault Title 069,RPG|Shooter,Open World|Story Rich,Nintendo Switch,3.05,2397,95,https://media.rawg.io/media/games/cover_3069.jpg
-3070,pixelvault-title-070,PixelVault Title 070,PixelVault Title 070,Simulation,Singleplayer|Multiplayer,PlayStation 5|Nintendo Switch,4.13,4858,74,https://media.rawg.io/media/games/cover_3070.jpg
-3071,pixelvault-title-071,PixelVault Title 071,PixelVault Title 071,Indie,Sci-fi|Multiplayer,PlayStation 5|Nintendo Switch,3.68,228,77,https://media.rawg.io/media/games/cover_3071.jpg
-3072,pixelvault-title-072,PixelVault Title 072,PixelVault Title 072,RPG|Action,Open World|Fantasy,Xbox Series S/X|Nintendo Switch,4.17,3102,71,https://media.rawg.io/media/games/cover_3072.jpg
-3073,pixelvault-title-073,PixelVault Title 073,PixelVault Title 073,Shooter,Story Rich|Multiplayer,Xbox Series S/X,3.56,3148,94,https://media.rawg.io/media/games/cover_3073.jpg
-3074,pixelvault-title-074,PixelVault Title 074,PixelVault Title 074,Strategy|Shooter,Sci-fi|Singleplayer,PlayStation 5|Xbox Series S/X,4.48,1267,71,https://media.rawg.io/media/games/cover_3074.jpg
-3075,pixelvault-title-075,PixelVault Title 075,PixelVault Title 075,Indie|Shooter,Fantasy|Singleplayer,Nintendo Switch,2.92,4217,62,https://media.rawg.io/media/games/cover_3075.jpg
-3076,pixelvault-title-076,PixelVault Title 076,PixelVault Title 076,Adventure,Open World|Multiplayer,PC|Nintendo Switch,2.83,2211,89,https://media.rawg.io/media/games/cover_3076.jpg
-3077,pixelvault-title-077,PixelVault Title 077,PixelVault Title 077,Indie|Strategy|Simulation,Multiplayer|Story Rich,Xbox Series S/X,4.81,1856,62,https://media.rawg.io/media/games/cover_3077.jpg
-3078,pixelvault-title-078,PixelVault Title 078,PixelVault Title 078,Simulation|Strategy|Indie,Story Rich|Singleplayer,PlayStation 5|Nintendo Switch,2.82,3391,67,https://media.rawg.io/media/games/cover_3078.jpg
-3079,pixelvault-title-079,PixelVault Title 079,PixelVault Title 079,Shooter|Indie|RPG,Open World|Fantasy,Nintendo Switch|Xbox Series S/X,4.88,4203,83,https://media.rawg.io/media/games/cover_3079.jpg
-3080,pixelvault-title-080,PixelVault Title 080,PixelVault Title 080,Adventure,Fantasy|Open World,PC,4.39,254,75,https://media.rawg.io/media/games/cover_3080.jpg
-3081,pixelvault-title-081,PixelVault Title 081,PixelVault Title 081,Simulation|Indie,Fantasy|Multiplayer,Xbox Series S/X|PC,3.41,1202,66,https://media.rawg.io/media/games/cover_3081.jpg
-3082,pixelvault-title-082,PixelVault Title 082,PixelVault Title 082,Shooter|Strategy,Singleplayer|Open World,PC,4.57,4277,82,https://media.rawg.io/media/games/cover_3082.jpg
-3083,pixelvault-title-083,PixelVault Title 083,PixelVault Title 083,Adventure|Indie,Story Rich|Sci-fi,Xbox Series S/X,3.93,1864,91,https://media.rawg.io/media/games/cover_3083.jpg
-3084,pixelvault-title-084,PixelVault Title 084,PixelVault Title 084,Simulation|Shooter,Open World|Story Rich,Xbox Series S/X|PlayStation 5,4.71,1559,81,https://media.rawg.io/media/games/cover_3084.jpg
-3085,pixelvault-title-085,PixelVault Title 085,PixelVault Title 085,Shooter,Multiplayer|Open World,Nintendo Switch,3.02,2680,60,https://media.rawg.io/media/games/cover_3085.jpg
-3086,pixelvault-title-086,PixelVault Title 086,PixelVault Title 086,Shooter|Simulation,Open World|Story Rich,PlayStation 5,3.2,1332,60,https://media.rawg.io/media/games/cover_3086.jpg
-3087,pixelvault-title-087,PixelVault Title 087,PixelVault Title 087,Strategy|Shooter,Multiplayer|Open World,PC|PlayStation 5,4.28,1426,78,https://media.rawg.io/media/games/cover_3087.jpg
-3088,pixelvault-title-088,PixelVault Title 088,PixelVault Title 088,Strategy|Simulation,Fantasy|Story Rich,Xbox Series S/X|Nintendo Switch,4.31,1459,94,https://media.rawg.io/media/games/cover_3088.jpg
-3089,pixelvault-title-089,PixelVault Title 089,PixelVault Title 089,Strategy|Adventure,Singleplayer|Fantasy,Xbox Series S/X|PlayStation 5,4.17,2787,75,https://media.rawg.io/media/games/cover_3089.jpg
-3090,pixelvault-title-090,PixelVault Title 090,PixelVault Title 090,RPG|Shooter|Action,Story Rich|Fantasy,PC|PlayStation 5,2.89,2565,87,https://media.rawg.io/media/games/cover_3090.jpg
-3091,pixelvault-title-091,PixelVault Title 091,PixelVault Title 091,Shooter|Indie|Simulation,Fantasy|Multiplayer,PC,2.98,3978,67,https://media.rawg.io/media/games/cover_3091.jpg
-3092,pixelvault-title-092,PixelVault Title 092,PixelVault Title 092,Shooter|Adventure,Sci-fi|Open World,PC,3.58,4768,61,https://media.rawg.io/media/games/cover_3092.jpg
-3093,pixelvault-title-093,PixelVault Title 093,PixelVault Title 093,Action|Simulation,Story Rich|Sci-fi,PC|Nintendo Switch,4.48,3710,73,https://media.rawg.io/media/games/cover_3093.jpg
-3094,pixelvault-title-094,PixelVault Title 094,PixelVault Title 094,Simulation,Multiplayer|Singleplayer,Nintendo Switch,2.81,4761,78,https://media.rawg.io/media/games/cover_3094.jpg
-3095,pixelvault-title-095,PixelVault Title 095,PixelVault Title 095,Strategy,Open World|Singleplayer,Xbox Series S/X,4.21,4483,69,https://media.rawg.io/media/games/cover_3095.jpg
-3096,pixelvault-title-096,PixelVault Title 096,PixelVault Title 096,Indie,Story Rich|Sci-fi,Nintendo Switch|Xbox Series S/X,4.04,2272,74,https://media.rawg.io/media/games/cover_3096.jpg
-3097,pixelvault-title-097,PixelVault Title 097,PixelVault Title 097,RPG,Open World|Fantasy,Xbox Series S/X,3.52,469,76,https://media.rawg.io/media/games/cover_3097.jpg
-3098,pixelvault-title-098,PixelVault Title 098,PixelVault Title 098,Indie|Strategy|Adventure,Sci-fi|Multiplayer,PC|Nintendo Switch,4.89,4285,85,https://media.rawg.io/media/games/cover_3098.jpg
-3099,pixelvault-title-099,PixelVault Title 099,PixelVault Title 099,Indie|Simulation|Action,Open World|Multiplayer,PC,2.94,1858,72,https://media.rawg.io/media/games/cover_3099.jpg
-3100,pixelvault-title-100,PixelVault Title 100,PixelVault Title 100,Adventure,Multiplayer|Singleplayer,Nintendo Switch|PlayStation 5,3.68,4442,94,https://media.rawg.io/media/games/cover_3100.jpg
-3101,pixelvault-title-101,PixelVault Title 101,PixelVault Title 101,Shooter|Adventure|Simulation,Fantasy|Multiplayer,Xbox Series S/X,4.71,1660,71,https://media.rawg.io/media/games/cover_3101.jpg
-3102,pixelvault-title-102,PixelVault Title 102,PixelVault Title 102,Simulation|Shooter,Open World|Story Rich,PlayStation 5,3.31,1533,71,https://media.rawg.io/media/games/cover_3102.jpg
-3103,pixelvault-title-103,PixelVault Title 103,PixelVault Title 103,RPG,Fantasy|Multiplayer,PC,4.46,2829,81,https://media.rawg.io/media/games/cover_3103.jpg
-3104,pixelvault-title-104,PixelVault Title 104,PixelVault Title 104,Adventure|Simulation|Indie,Sci-fi|Story Rich,Nintendo Switch,4.7,1371,88,https://media.rawg.io/media/games/cover_3104.jpg
-3105,pixelvault-title-105,PixelVault Title 105,PixelVault Title 105,RPG|Simulation,Singleplayer|Multiplayer,PC|Nintendo Switch,3.71,2588,65,https://media.rawg.io/media/games/cover_3105.jpg
-3106,pixelvault-title-106,PixelVault Title 106,PixelVault Title 106,Simulation,Fantasy|Sci-fi,PC,3.32,2882,62,https://media.rawg.io/media/games/cover_3106.jpg
-3107,pixelvault-title-107,PixelVault Title 107,PixelVault Title 107,RPG|Indie|Adventure,Singleplayer|Fantasy,Xbox Series S/X,2.93,1953,92,https://media.rawg.io/media/games/cover_3107.jpg
-3108,pixelvault-title-108,PixelVault Title 108,PixelVault Title 108,RPG|Simulation|Indie,Fantasy|Multiplayer,PC,3.04,2103,91,https://media.rawg.io/media/games/cover_3108.jpg
-3109,pixelvault-title-109,PixelVault Title 109,PixelVault Title 109,Action,Story Rich|Singleplayer,PC,3.71,1698,79,https://media.rawg.io/media/games/cover_3109.jpg
-3110,pixelvault-title-110,PixelVault Title 110,PixelVault Title 110,Shooter|Adventure|Indie,Story Rich|Multiplayer,PlayStation 5|Nintendo Switch,3.28,3732,71,https://media.rawg.io/media/games/cover_3110.jpg
-3111,pixelvault-title-111,PixelVault Title 111,PixelVault Title 111,Simulation,Singleplayer|Open World,Nintendo Switch,3.12,3572,81,https://media.rawg.io/media/games/cover_3111.jpg
-3112,pixelvault-title-112,PixelVault Title 112,PixelVault Title 112,Indie,Singleplayer|Fantasy,PC,3.2,4091,61,https://media.rawg.io/media/games/cover_3112.jpg
-3113,pixelvault-title-113,PixelVault Title 113,PixelVault Title 113,Action,Fantasy|Story Rich,PC,4.04,2867,84,https://media.rawg.io/media/games/cover_3113.jpg
-3114,pixelvault-title-114,PixelVault Title 114,PixelVault Title 114,Indie|Action|RPG,Open World|Story Rich,Xbox Series S/X|Nintendo Switch,3.33,1279,93,https://media.rawg.io/media/games/cover_3114.jpg
-3115,pixelvault-title-115,PixelVault Title 115,PixelVault Title 115,Indie|Simulation,Fantasy|Sci-fi,Xbox Series S/X,3.47,4075,79,https://media.rawg.io/media/games/cover_3115.jpg
-3116,pixelvault-title-116,PixelVault Title 116,PixelVault Title 116,Indie|Adventure|Action,Story Rich|Open World,Nintendo Switch|PC,3.53,1947,60,https://media.rawg.io/media/games/cover_3116.jpg
-3117,pixelvault-title-117,PixelVault Title 117,PixelVault Title 117,Action|Adventure|Shooter,Multiplayer|Sci-fi,PC,4.05,4455,68,https://media.rawg.io/media/games/cover_3117.jpg
-3118,pixelvault-title-118,PixelVault Title 118,PixelVault Title 118,Shooter,Singleplayer|Sci-fi,PC,3.87,650,95,https://media.rawg.io/media/games/cover_3118.jpg
-3119,pixelvault-title-119,PixelVault Title 119,PixelVault Title 119,Action,Sci-fi|Singleplayer,Xbox Series S/X|PlayStation 5,4.68,678,63,https://media.rawg.io/media/games/cover_3119.jpg
-3120,pixelvault-title-120,PixelVault Title 120,PixelVault Title 120,RPG|Indie|Adventure,Sci-fi|Multiplayer,Xbox Series S/X,3.42,1750,83,https://media.rawg.io/media/games/cover_3120.jpg
+id,title,rating,ratings_count,metacritic,background_image,genres,platforms
+3001,The Witcher 3: Wild Hunt,4.85,516,86,https://cdn.akamai.steamstatic.com/steam/apps/292030/header.jpg,RPG,PC|PlayStation 5|Xbox Series S/X|Nintendo Switch
+3002,Red Dead Redemption 2,4.15,2041,89,https://cdn.akamai.steamstatic.com/steam/apps/1174180/header.jpg,Action|Adventure,PC|PlayStation 4|Xbox One
+3003,Cyberpunk 2077,4.13,4146,65,https://cdn.akamai.steamstatic.com/steam/apps/1091500/header.jpg,RPG|Sci-Fi,PC|PlayStation 5|Xbox Series S/X
+3004,Elden Ring,2.89,2755,65,https://cdn.akamai.steamstatic.com/steam/apps/1245620/header.jpg,Action|RPG,PC|PlayStation 5|Xbox Series S/X
+3005,Grand Theft Auto V,3.2,2374,76,https://cdn.akamai.steamstatic.com/steam/apps/271590/header.jpg,Action|Adventure,PC|PlayStation 5|Xbox Series S/X
+3006,God of War,4.55,3167,85,https://cdn.akamai.steamstatic.com/steam/apps/1593500/header.jpg,Action|Adventure,PC|PlayStation 4|PlayStation 5
+3007,Hollow Knight,4.23,1477,82,https://cdn.akamai.steamstatic.com/steam/apps/367520/header.jpg,Indie|Platformer,PC|Nintendo Switch|PlayStation 4
+3008,Portal 2,4.28,1421,88,https://cdn.akamai.steamstatic.com/steam/apps/620/header.jpg,Puzzle|Sci-Fi,PC|Xbox 360|PlayStation 3
+3009,Hades,3.79,3358,90,https://cdn.akamai.steamstatic.com/steam/apps/1145360/header.jpg,Action|Roguelike,PC|Nintendo Switch|PlayStation 5
+3010,Baldur's Gate 3,3.44,3034,61,https://cdn.akamai.steamstatic.com/steam/apps/1086940/header.jpg,RPG|Strategy,PC|PlayStation 5|Xbox Series S/X
+3011,Counter-Strike 2,3.39,338,93,https://cdn.akamai.steamstatic.com/steam/apps/730/header.jpg,Shooter,PC
+3012,Stardew Valley,3.65,2118,89,https://cdn.akamai.steamstatic.com/steam/apps/413150/header.jpg,Simulation|Indie,PC|Nintendo Switch|PlayStation 4
+3013,Doom Eternal,3.77,3625,85,https://cdn.akamai.steamstatic.com/steam/apps/782330/header.jpg,Shooter|Action,PC|PlayStation 5|Xbox Series S/X
+3014,Sekiro: Shadows Die Twice,3.74,872,73,https://cdn.akamai.steamstatic.com/steam/apps/814380/header.jpg,Action|Adventure,PC|PlayStation 4|Xbox One
+3015,Celeste,3.05,483,72,https://cdn.akamai.steamstatic.com/steam/apps/504230/header.jpg,Platformer|Indie,PC|Nintendo Switch|PlayStation 4
+3016,Resident Evil 4,4.31,3955,76,https://cdn.akamai.steamstatic.com/steam/apps/2050650/header.jpg,Horror|Action,PC|PlayStation 5|Xbox Series S/X
+3017,Dark Souls III,4.02,1564,79,https://cdn.akamai.steamstatic.com/steam/apps/374320/header.jpg,RPG|Action,PC|PlayStation 4|Xbox One
+3018,Terraria,3.71,1577,82,https://cdn.akamai.steamstatic.com/steam/apps/105600/header.jpg,Adventure|Sandbox,PC|Nintendo Switch|PlayStation 4
+3019,Subnautica,2.89,2108,66,https://cdn.akamai.steamstatic.com/steam/apps/264710/header.jpg,Survival|Adventure,PC|PlayStation 5|Nintendo Switch
+3020,Disco Elysium,3.16,1534,93,https://cdn.akamai.steamstatic.com/steam/apps/632470/header.jpg,RPG|Indie,PC|PlayStation 5|Nintendo Switch
+3021,Control Ultimate Edition,2.97,3924,69,https://cdn.akamai.steamstatic.com/steam/apps/870780/header.jpg,Action|Sci-Fi,PC|PlayStation 5|Xbox Series S/X
+3022,Horizon Zero Dawn,3.5,2747,78,https://cdn.akamai.steamstatic.com/steam/apps/1151640/header.jpg,Action|RPG,PC|PlayStation 4|PlayStation 5
+3023,Death Stranding,3.03,2792,83,https://cdn.akamai.steamstatic.com/steam/apps/1850570/header.jpg,Adventure|Sci-Fi,PC|PlayStation 5
+3024,Monster Hunter: World,4.72,4877,68,https://cdn.akamai.steamstatic.com/steam/apps/582010/header.jpg,Action|RPG,PC|PlayStation 4|Xbox One
+3025,The Witcher 3: Wild Hunt (Ed. 2),4.5,4157,94,https://cdn.akamai.steamstatic.com/steam/apps/292030/header.jpg,RPG,PC|PlayStation 5|Xbox Series S/X|Nintendo Switch
+3026,Red Dead Redemption 2 (Ed. 2),4.77,944,65,https://cdn.akamai.steamstatic.com/steam/apps/1174180/header.jpg,Action|Adventure,PC|PlayStation 4|Xbox One
+3027,Cyberpunk 2077 (Ed. 2),4.68,4459,64,https://cdn.akamai.steamstatic.com/steam/apps/1091500/header.jpg,RPG|Sci-Fi,PC|PlayStation 5|Xbox Series S/X
+3028,Elden Ring (Ed. 2),3.0,3696,86,https://cdn.akamai.steamstatic.com/steam/apps/1245620/header.jpg,Action|RPG,PC|PlayStation 5|Xbox Series S/X
+3029,Grand Theft Auto V (Ed. 2),3.12,4164,86,https://cdn.akamai.steamstatic.com/steam/apps/271590/header.jpg,Action|Adventure,PC|PlayStation 5|Xbox Series S/X
+3030,God of War (Ed. 2),3.45,4990,87,https://cdn.akamai.steamstatic.com/steam/apps/1593500/header.jpg,Action|Adventure,PC|PlayStation 4|PlayStation 5
+3031,Hollow Knight (Ed. 2),3.28,118,70,https://cdn.akamai.steamstatic.com/steam/apps/367520/header.jpg,Indie|Platformer,PC|Nintendo Switch|PlayStation 4
+3032,Portal 2 (Ed. 2),4.26,3842,80,https://cdn.akamai.steamstatic.com/steam/apps/620/header.jpg,Puzzle|Sci-Fi,PC|Xbox 360|PlayStation 3
+3033,Hades (Ed. 2),4.75,662,62,https://cdn.akamai.steamstatic.com/steam/apps/1145360/header.jpg,Action|Roguelike,PC|Nintendo Switch|PlayStation 5
+3034,Baldur's Gate 3 (Ed. 2),3.4,4803,93,https://cdn.akamai.steamstatic.com/steam/apps/1086940/header.jpg,RPG|Strategy,PC|PlayStation 5|Xbox Series S/X
+3035,Counter-Strike 2 (Ed. 2),3.68,744,60,https://cdn.akamai.steamstatic.com/steam/apps/730/header.jpg,Shooter,PC
+3036,Stardew Valley (Ed. 2),3.03,1475,89,https://cdn.akamai.steamstatic.com/steam/apps/413150/header.jpg,Simulation|Indie,PC|Nintendo Switch|PlayStation 4
+3037,Doom Eternal (Ed. 2),4.07,4345,70,https://cdn.akamai.steamstatic.com/steam/apps/782330/header.jpg,Shooter|Action,PC|PlayStation 5|Xbox Series S/X
+3038,Sekiro: Shadows Die Twice (Ed. 2),3.32,1380,68,https://cdn.akamai.steamstatic.com/steam/apps/814380/header.jpg,Action|Adventure,PC|PlayStation 4|Xbox One
+3039,Celeste (Ed. 2),3.45,4132,93,https://cdn.akamai.steamstatic.com/steam/apps/504230/header.jpg,Platformer|Indie,PC|Nintendo Switch|PlayStation 4
+3040,Resident Evil 4 (Ed. 2),3.12,2305,64,https://cdn.akamai.steamstatic.com/steam/apps/2050650/header.jpg,Horror|Action,PC|PlayStation 5|Xbox Series S/X
+3041,Dark Souls III (Ed. 2),4.23,2976,88,https://cdn.akamai.steamstatic.com/steam/apps/374320/header.jpg,RPG|Action,PC|PlayStation 4|Xbox One
+3042,Terraria (Ed. 2),3.18,4451,68,https://cdn.akamai.steamstatic.com/steam/apps/105600/header.jpg,Adventure|Sandbox,PC|Nintendo Switch|PlayStation 4
+3043,Subnautica (Ed. 2),3.58,293,93,https://cdn.akamai.steamstatic.com/steam/apps/264710/header.jpg,Survival|Adventure,PC|PlayStation 5|Nintendo Switch
+3044,Disco Elysium (Ed. 2),3.01,4193,90,https://cdn.akamai.steamstatic.com/steam/apps/632470/header.jpg,RPG|Indie,PC|PlayStation 5|Nintendo Switch
+3045,Control Ultimate Edition (Ed. 2),3.93,716,71,https://cdn.akamai.steamstatic.com/steam/apps/870780/header.jpg,Action|Sci-Fi,PC|PlayStation 5|Xbox Series S/X
+3046,Horizon Zero Dawn (Ed. 2),3.09,2196,77,https://cdn.akamai.steamstatic.com/steam/apps/1151640/header.jpg,Action|RPG,PC|PlayStation 4|PlayStation 5
+3047,Death Stranding (Ed. 2),3.49,1863,75,https://cdn.akamai.steamstatic.com/steam/apps/1850570/header.jpg,Adventure|Sci-Fi,PC|PlayStation 5
+3048,Monster Hunter: World (Ed. 2),3.49,2329,79,https://cdn.akamai.steamstatic.com/steam/apps/582010/header.jpg,Action|RPG,PC|PlayStation 4|Xbox One
+3049,The Witcher 3: Wild Hunt (Ed. 3),3.23,3687,81,https://cdn.akamai.steamstatic.com/steam/apps/292030/header.jpg,RPG,PC|PlayStation 5|Xbox Series S/X|Nintendo Switch
+3050,Red Dead Redemption 2 (Ed. 3),4.77,3630,64,https://cdn.akamai.steamstatic.com/steam/apps/1174180/header.jpg,Action|Adventure,PC|PlayStation 4|Xbox One
+3051,Cyberpunk 2077 (Ed. 3),4.04,1304,61,https://cdn.akamai.steamstatic.com/steam/apps/1091500/header.jpg,RPG|Sci-Fi,PC|PlayStation 5|Xbox Series S/X
+3052,Elden Ring (Ed. 3),4.0,2405,76,https://cdn.akamai.steamstatic.com/steam/apps/1245620/header.jpg,Action|RPG,PC|PlayStation 5|Xbox Series S/X
+3053,Grand Theft Auto V (Ed. 3),3.05,642,85,https://cdn.akamai.steamstatic.com/steam/apps/271590/header.jpg,Action|Adventure,PC|PlayStation 5|Xbox Series S/X
+3054,God of War (Ed. 3),3.5,3704,92,https://cdn.akamai.steamstatic.com/steam/apps/1593500/header.jpg,Action|Adventure,PC|PlayStation 4|PlayStation 5
+3055,Hollow Knight (Ed. 3),4.77,781,79,https://cdn.akamai.steamstatic.com/steam/apps/367520/header.jpg,Indie|Platformer,PC|Nintendo Switch|PlayStation 4
+3056,Portal 2 (Ed. 3),3.81,742,73,https://cdn.akamai.steamstatic.com/steam/apps/620/header.jpg,Puzzle|Sci-Fi,PC|Xbox 360|PlayStation 3
+3057,Hades (Ed. 3),4.14,4260,64,https://cdn.akamai.steamstatic.com/steam/apps/1145360/header.jpg,Action|Roguelike,PC|Nintendo Switch|PlayStation 5
+3058,Baldur's Gate 3 (Ed. 3),4.53,2184,70,https://cdn.akamai.steamstatic.com/steam/apps/1086940/header.jpg,RPG|Strategy,PC|PlayStation 5|Xbox Series S/X
+3059,Counter-Strike 2 (Ed. 3),4.65,4985,84,https://cdn.akamai.steamstatic.com/steam/apps/730/header.jpg,Shooter,PC
+3060,Stardew Valley (Ed. 3),4.17,3135,63,https://cdn.akamai.steamstatic.com/steam/apps/413150/header.jpg,Simulation|Indie,PC|Nintendo Switch|PlayStation 4
+3061,Doom Eternal (Ed. 3),4.18,4557,92,https://cdn.akamai.steamstatic.com/steam/apps/782330/header.jpg,Shooter|Action,PC|PlayStation 5|Xbox Series S/X
+3062,Sekiro: Shadows Die Twice (Ed. 3),3.3,1474,90,https://cdn.akamai.steamstatic.com/steam/apps/814380/header.jpg,Action|Adventure,PC|PlayStation 4|Xbox One
+3063,Celeste (Ed. 3),4.56,3505,76,https://cdn.akamai.steamstatic.com/steam/apps/504230/header.jpg,Platformer|Indie,PC|Nintendo Switch|PlayStation 4
+3064,Resident Evil 4 (Ed. 3),4.12,475,90,https://cdn.akamai.steamstatic.com/steam/apps/2050650/header.jpg,Horror|Action,PC|PlayStation 5|Xbox Series S/X
+3065,Dark Souls III (Ed. 3),4.86,3564,86,https://cdn.akamai.steamstatic.com/steam/apps/374320/header.jpg,RPG|Action,PC|PlayStation 4|Xbox One
+3066,Terraria (Ed. 3),4.29,2087,66,https://cdn.akamai.steamstatic.com/steam/apps/105600/header.jpg,Adventure|Sandbox,PC|Nintendo Switch|PlayStation 4
+3067,Subnautica (Ed. 3),4.14,3931,91,https://cdn.akamai.steamstatic.com/steam/apps/264710/header.jpg,Survival|Adventure,PC|PlayStation 5|Nintendo Switch
+3068,Disco Elysium (Ed. 3),4.27,1324,83,https://cdn.akamai.steamstatic.com/steam/apps/632470/header.jpg,RPG|Indie,PC|PlayStation 5|Nintendo Switch
+3069,Control Ultimate Edition (Ed. 3),3.05,2397,95,https://cdn.akamai.steamstatic.com/steam/apps/870780/header.jpg,Action|Sci-Fi,PC|PlayStation 5|Xbox Series S/X
+3070,Horizon Zero Dawn (Ed. 3),4.13,4858,74,https://cdn.akamai.steamstatic.com/steam/apps/1151640/header.jpg,Action|RPG,PC|PlayStation 4|PlayStation 5
+3071,Death Stranding (Ed. 3),3.68,228,77,https://cdn.akamai.steamstatic.com/steam/apps/1850570/header.jpg,Adventure|Sci-Fi,PC|PlayStation 5
+3072,Monster Hunter: World (Ed. 3),4.17,3102,71,https://cdn.akamai.steamstatic.com/steam/apps/582010/header.jpg,Action|RPG,PC|PlayStation 4|Xbox One
+3073,The Witcher 3: Wild Hunt (Ed. 4),3.56,3148,94,https://cdn.akamai.steamstatic.com/steam/apps/292030/header.jpg,RPG,PC|PlayStation 5|Xbox Series S/X|Nintendo Switch
+3074,Red Dead Redemption 2 (Ed. 4),4.48,1267,71,https://cdn.akamai.steamstatic.com/steam/apps/1174180/header.jpg,Action|Adventure,PC|PlayStation 4|Xbox One
+3075,Cyberpunk 2077 (Ed. 4),2.92,4217,62,https://cdn.akamai.steamstatic.com/steam/apps/1091500/header.jpg,RPG|Sci-Fi,PC|PlayStation 5|Xbox Series S/X
+3076,Elden Ring (Ed. 4),2.83,2211,89,https://cdn.akamai.steamstatic.com/steam/apps/1245620/header.jpg,Action|RPG,PC|PlayStation 5|Xbox Series S/X
+3077,Grand Theft Auto V (Ed. 4),4.81,1856,62,https://cdn.akamai.steamstatic.com/steam/apps/271590/header.jpg,Action|Adventure,PC|PlayStation 5|Xbox Series S/X
+3078,God of War (Ed. 4),2.82,3391,67,https://cdn.akamai.steamstatic.com/steam/apps/1593500/header.jpg,Action|Adventure,PC|PlayStation 4|PlayStation 5
+3079,Hollow Knight (Ed. 4),4.88,4203,83,https://cdn.akamai.steamstatic.com/steam/apps/367520/header.jpg,Indie|Platformer,PC|Nintendo Switch|PlayStation 4
+3080,Portal 2 (Ed. 4),4.39,254,75,https://cdn.akamai.steamstatic.com/steam/apps/620/header.jpg,Puzzle|Sci-Fi,PC|Xbox 360|PlayStation 3
+3081,Hades (Ed. 4),3.41,1202,66,https://cdn.akamai.steamstatic.com/steam/apps/1145360/header.jpg,Action|Roguelike,PC|Nintendo Switch|PlayStation 5
+3082,Baldur's Gate 3 (Ed. 4),4.57,4277,82,https://cdn.akamai.steamstatic.com/steam/apps/1086940/header.jpg,RPG|Strategy,PC|PlayStation 5|Xbox Series S/X
+3083,Counter-Strike 2 (Ed. 4),3.93,1864,91,https://cdn.akamai.steamstatic.com/steam/apps/730/header.jpg,Shooter,PC
+3084,Stardew Valley (Ed. 4),4.71,1559,81,https://cdn.akamai.steamstatic.com/steam/apps/413150/header.jpg,Simulation|Indie,PC|Nintendo Switch|PlayStation 4
+3085,Doom Eternal (Ed. 4),3.02,2680,60,https://cdn.akamai.steamstatic.com/steam/apps/782330/header.jpg,Shooter|Action,PC|PlayStation 5|Xbox Series S/X
+3086,Sekiro: Shadows Die Twice (Ed. 4),3.2,1332,60,https://cdn.akamai.steamstatic.com/steam/apps/814380/header.jpg,Action|Adventure,PC|PlayStation 4|Xbox One
+3087,Celeste (Ed. 4),4.28,1426,78,https://cdn.akamai.steamstatic.com/steam/apps/504230/header.jpg,Platformer|Indie,PC|Nintendo Switch|PlayStation 4
+3088,Resident Evil 4 (Ed. 4),4.31,1459,94,https://cdn.akamai.steamstatic.com/steam/apps/2050650/header.jpg,Horror|Action,PC|PlayStation 5|Xbox Series S/X
+3089,Dark Souls III (Ed. 4),4.17,2787,75,https://cdn.akamai.steamstatic.com/steam/apps/374320/header.jpg,RPG|Action,PC|PlayStation 4|Xbox One
+3090,Terraria (Ed. 4),2.89,2565,87,https://cdn.akamai.steamstatic.com/steam/apps/105600/header.jpg,Adventure|Sandbox,PC|Nintendo Switch|PlayStation 4
+3091,Subnautica (Ed. 4),2.98,3978,67,https://cdn.akamai.steamstatic.com/steam/apps/264710/header.jpg,Survival|Adventure,PC|PlayStation 5|Nintendo Switch
+3092,Disco Elysium (Ed. 4),3.58,4768,61,https://cdn.akamai.steamstatic.com/steam/apps/632470/header.jpg,RPG|Indie,PC|PlayStation 5|Nintendo Switch
+3093,Control Ultimate Edition (Ed. 4),4.48,3710,73,https://cdn.akamai.steamstatic.com/steam/apps/870780/header.jpg,Action|Sci-Fi,PC|PlayStation 5|Xbox Series S/X
+3094,Horizon Zero Dawn (Ed. 4),2.81,4761,78,https://cdn.akamai.steamstatic.com/steam/apps/1151640/header.jpg,Action|RPG,PC|PlayStation 4|PlayStation 5
+3095,Death Stranding (Ed. 4),4.21,4483,69,https://cdn.akamai.steamstatic.com/steam/apps/1850570/header.jpg,Adventure|Sci-Fi,PC|PlayStation 5
+3096,Monster Hunter: World (Ed. 4),4.04,2272,74,https://cdn.akamai.steamstatic.com/steam/apps/582010/header.jpg,Action|RPG,PC|PlayStation 4|Xbox One
+3097,The Witcher 3: Wild Hunt (Ed. 5),3.52,469,76,https://cdn.akamai.steamstatic.com/steam/apps/292030/header.jpg,RPG,PC|PlayStation 5|Xbox Series S/X|Nintendo Switch
+3098,Red Dead Redemption 2 (Ed. 5),4.89,4285,85,https://cdn.akamai.steamstatic.com/steam/apps/1174180/header.jpg,Action|Adventure,PC|PlayStation 4|Xbox One
+3099,Cyberpunk 2077 (Ed. 5),2.94,1858,72,https://cdn.akamai.steamstatic.com/steam/apps/1091500/header.jpg,RPG|Sci-Fi,PC|PlayStation 5|Xbox Series S/X
+3100,Elden Ring (Ed. 5),3.68,4442,94,https://cdn.akamai.steamstatic.com/steam/apps/1245620/header.jpg,Action|RPG,PC|PlayStation 5|Xbox Series S/X
+3101,Grand Theft Auto V (Ed. 5),4.71,1660,71,https://cdn.akamai.steamstatic.com/steam/apps/271590/header.jpg,Action|Adventure,PC|PlayStation 5|Xbox Series S/X
+3102,God of War (Ed. 5),3.31,1533,71,https://cdn.akamai.steamstatic.com/steam/apps/1593500/header.jpg,Action|Adventure,PC|PlayStation 4|PlayStation 5
+3103,Hollow Knight (Ed. 5),4.46,2829,81,https://cdn.akamai.steamstatic.com/steam/apps/367520/header.jpg,Indie|Platformer,PC|Nintendo Switch|PlayStation 4
+3104,Portal 2 (Ed. 5),4.7,1371,88,https://cdn.akamai.steamstatic.com/steam/apps/620/header.jpg,Puzzle|Sci-Fi,PC|Xbox 360|PlayStation 3
+3105,Hades (Ed. 5),3.71,2588,65,https://cdn.akamai.steamstatic.com/steam/apps/1145360/header.jpg,Action|Roguelike,PC|Nintendo Switch|PlayStation 5
+3106,Baldur's Gate 3 (Ed. 5),3.32,2882,62,https://cdn.akamai.steamstatic.com/steam/apps/1086940/header.jpg,RPG|Strategy,PC|PlayStation 5|Xbox Series S/X
+3107,Counter-Strike 2 (Ed. 5),2.93,1953,92,https://cdn.akamai.steamstatic.com/steam/apps/730/header.jpg,Shooter,PC
+3108,Stardew Valley (Ed. 5),3.04,2103,91,https://cdn.akamai.steamstatic.com/steam/apps/413150/header.jpg,Simulation|Indie,PC|Nintendo Switch|PlayStation 4
+3109,Doom Eternal (Ed. 5),3.71,1698,79,https://cdn.akamai.steamstatic.com/steam/apps/782330/header.jpg,Shooter|Action,PC|PlayStation 5|Xbox Series S/X
+3110,Sekiro: Shadows Die Twice (Ed. 5),3.28,3732,71,https://cdn.akamai.steamstatic.com/steam/apps/814380/header.jpg,Action|Adventure,PC|PlayStation 4|Xbox One
+3111,Celeste (Ed. 5),3.12,3572,81,https://cdn.akamai.steamstatic.com/steam/apps/504230/header.jpg,Platformer|Indie,PC|Nintendo Switch|PlayStation 4
+3112,Resident Evil 4 (Ed. 5),3.2,4091,61,https://cdn.akamai.steamstatic.com/steam/apps/2050650/header.jpg,Horror|Action,PC|PlayStation 5|Xbox Series S/X
+3113,Dark Souls III (Ed. 5),4.04,2867,84,https://cdn.akamai.steamstatic.com/steam/apps/374320/header.jpg,RPG|Action,PC|PlayStation 4|Xbox One
+3114,Terraria (Ed. 5),3.33,1279,93,https://cdn.akamai.steamstatic.com/steam/apps/105600/header.jpg,Adventure|Sandbox,PC|Nintendo Switch|PlayStation 4
+3115,Subnautica (Ed. 5),3.47,4075,79,https://cdn.akamai.steamstatic.com/steam/apps/264710/header.jpg,Survival|Adventure,PC|PlayStation 5|Nintendo Switch
+3116,Disco Elysium (Ed. 5),3.53,1947,60,https://cdn.akamai.steamstatic.com/steam/apps/632470/header.jpg,RPG|Indie,PC|PlayStation 5|Nintendo Switch
+3117,Control Ultimate Edition (Ed. 5),4.05,4455,68,https://cdn.akamai.steamstatic.com/steam/apps/870780/header.jpg,Action|Sci-Fi,PC|PlayStation 5|Xbox Series S/X
+3118,Horizon Zero Dawn (Ed. 5),3.87,650,95,https://cdn.akamai.steamstatic.com/steam/apps/1151640/header.jpg,Action|RPG,PC|PlayStation 4|PlayStation 5
+3119,Death Stranding (Ed. 5),4.68,678,63,https://cdn.akamai.steamstatic.com/steam/apps/1850570/header.jpg,Adventure|Sci-Fi,PC|PlayStation 5
+3120,Monster Hunter: World (Ed. 5),3.42,1750,83,https://cdn.akamai.steamstatic.com/steam/apps/582010/header.jpg,Action|RPG,PC|PlayStation 4|Xbox One
