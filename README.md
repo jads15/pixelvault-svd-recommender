@@ -68,12 +68,26 @@ $$\hat{r}_{u,j} = \mathrm{clip}\Big(\mu_u + (U_k \Sigma_k)_{u,:} \cdot (V_k^T)_{
 
 $$E(k) = \frac{\sum_{i=1}^{k} \sigma_i^2}{\sum_{i=1}^{r} \sigma_i^2}$$
 
----
-
 ## Instalação
 
-1. **Criar ambiente virtual:**
+1. **Criar e ativar o ambiente virtual:**
 
 ```bash
 python -m venv .venv
 source .venv/bin/activate
+```
+
+*(No Windows, ative com `.venv\Scripts\activate`)*
+
+2. **Instalar dependências:**
+
+```bash
+pip install -r requirements.txt
+```
+
+3. **Configurar chave da API (opcional quando o cache local já existe):**
+
+```bash
+cp .env.example .env
+# Edite o arquivo .env e preencha RAWG_API_KEY
+```
