@@ -1,6 +1,5 @@
 """API REST FastAPI para recomendacoes colaborativas via SVD."""
 
-from __future__ import annotations
 
 from contextlib import asynccontextmanager
 from dataclasses import dataclass
