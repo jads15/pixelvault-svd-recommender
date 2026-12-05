@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PixelVault SVD Recommender</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen font-sans">
+  <header class="border-b border-slate-800 bg-slate-900/80 sticky top-0 z-10 backdrop-blur">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex flex-wrap items-center justify-between gap-4">
+      <div>
+        <h1 class="text-xl font-bold text-emerald-400">PixelVault SVD</h1>
+        <p class="text-xs text-slate-400">Recomendador Colaborativo por Decomposição em Valores Singulares</p>
+      </div>
+      <div id="healthBadge" class="text-xs bg-slate-800 px-3 py-1.5 rounded-full text-slate-300 border border-slate-700">
+        Conectando à API...
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 py-8 space-y-10">
+    <!-- Controles -->
+    <section class="grid md:grid-cols-2 gap-4 bg-slate-900 p-5 rounded-xl border border-slate-800">
+      <div>
+        <label class="block text-xs uppercase tracking-wider text-slate-400 mb-2">Recomendar para Usuário (ID)</label>
+        <div class="flex gap-2">
+          <input id="userIdInput" type="number" value="12" min="1"
+            class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-emerald-500" />
+          <button onclick="loadUserRecs()"
+            class="bg-emerald-600 hover:bg-emerald-500 px-4 py-2 rounded-lg text-sm font-semibold transition">
+            Recomendar
+          </button>
+        </div>
+      </div>
+
+      <div>
+        <label class="block text-xs uppercase tracking-wider text-slate-400 mb-2">Filtrar Catálogo por Plataforma</label>
+        <div class="flex gap-2">
+          <input id="platformInput" type="text" placeholder="Ex: PC, PlayStation 5 (ou vazio)"
+            class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-indigo-500" />
+          <button onclick="loadCatalog()"
+            class="bg-indigo-600 hover:bg-indigo-500 px-4 py-2 rounded-lg text-sm font-semibold transition">
+            Filtrar
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção Dinâmica (Recomendações ou Similares) -->
+    <section id="highlightSection" class="hidden space-y-4">
+      <div class="flex items-center justify-between">
+        <h2 id="highlightTitle" class="text-lg font-semibold text-emerald-400">Recomendações</h2>
+        <button onclick="document.getElementById('highlightSection').classList.add('hidden')"
+          class="text-xs text-slate-400 hover:text-white">Fechar</button>
+      </div>
+      <div id="highlightGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+    </section>
+
+    <!-- Catálogo -->
+    <section class="space-y-4">
+      <h2 class="text-lg font-semibold text-slate-200">Catálogo de Jogos (clique em um jogo para ver similares no espaço latente)</h2>
+      <div id="catalogGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+    </section>
+  </main>
+
+  <script>
+    const API = "http://127.0.0.1:8000";
+
+    async function checkHealth() {
+      const badge = document.getElementById("healthBadge");
+      try {
+        const res = await fetch(`${API}/health`);
+        const data = await res.json();
+        badge.innerHTML = `● Online | Matriz: <b>${data.dimensions}</b> | k=<b>${data.active_k}</b> | Var: <b>${(data.explained_variance * 100).toFixed(0)}%</b>`;
+        badge.classList.replace("text-slate-300", "text-emerald-300");
+      } catch {
+        badge.textContent = "● API Offline (rode o uvicorn na porta 8000)";
+        badge.classList.replace("text-slate-300", "text-rose-400");
+      }
+    }
+
+    function cardTemplate(game, extraBadge = "") {
+      const id = game.id ?? game.game_id;
+      const img = game.background_image || "https://placehold.co/600x340/1e293b/94a3b8?text=Sem+Capa";
+      return `
+        <div onclick="loadSimilar(${id}, '${(game.title || 'Jogo #' + id).replace(/'/g, "")}')"
+          class="cursor-pointer group bg-slate-900 border border-slate-800 hover:border-emerald-500/60 rounded-xl overflow-hidden transition flex flex-col">
+          <div class="relative h-40 bg-slate-800 overflow-hidden">
+            <img src="${img}" alt="${game.title || id}" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
+            ${extraBadge}
+          </div>
+          <div class="p-4 flex-1 flex flex-col justify-between space-y-3">
+            <h3 class="font-semibold text-slate-100 leading-snug">${game.title || `Jogo ID ${id}`}</h3>
+            <div class="flex items-center justify-between text-xs text-slate-400 pt-2 border-t border-slate-800">
+              <span>ID: ${id}</span>
+              <span>Rating: <b class="text-slate-200">${game.rating ?? "-"}</b></span>
+              <span>Metacritic: <b class="text-amber-400">${game.metacritic ?? "-"}</b></span>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    async function loadCatalog() {
+      const platform = encodeURIComponent(document.getElementById("platformInput").value.trim());
+      const res = await fetch(`${API}/games?platform=${platform}&limit=12`);
+      const games = await res.json();
+      document.getElementById("catalogGrid").innerHTML = games.length
+        ? games.map(g => cardTemplate(g)).join("")
+        : `<p class="text-slate-400 text-sm">Nenhum jogo encontrado para essa plataforma.</p>`;
+    }
+
+    async function loadUserRecs() {
+      const userId = document.getElementById("userIdInput").value;
+      const section = document.getElementById("highlightSection");
+      const grid = document.getElementById("highlightGrid");
+      document.getElementById("highlightTitle").textContent = `Top Recomendações para Usuário #${userId}`;
+      section.classList.remove("hidden");
+
+      const res = await fetch(`${API}/recommend/user/${userId}?top_n=6&exclude_played=true`);
+      const recs = await res.json();
+      grid.innerHTML = Array.isArray(recs) && recs.length
+        ? recs.map(g => cardTemplate(g, `<span class="absolute top-2 right-2 bg-emerald-600 text-white text-xs font-bold px-2.5 py-1 rounded-md shadow">Nota Prev: ${g.predicted_rating.toFixed(2)}</span>`)).join("")
+        : `<p class="text-slate-400 text-sm col-span-3">Sem recomendações personalizadas (usuário em cold start ou inexistente).</p>`;
+    }
+
+    async function loadSimilar(gameId, title) {
+      const section = document.getElementById("highlightSection");
+      const grid = document.getElementById("highlightGrid");
+      document.getElementById("highlightTitle").textContent = `Similares no Espaço Latente a: ${title}`;
+      section.classList.remove("hidden");
+      section.scrollIntoView({ behavior: "smooth" });
+
+      const res = await fetch(`${API}/recommend/similar/${gameId}?top_n=6&min_sim=0.0`);
+      const sims = await res.json();
+      grid.innerHTML = sims.length
+        ? sims.map(g => cardTemplate(g, `<span class="absolute top-2 right-2 bg-indigo-600 text-white text-xs font-bold px-2.5 py-1 rounded-md shadow">Cosseno: ${(g.cosine_similarity * 100).toFixed(1)}%</span>`)).join("")
+        : `<p class="text-slate-400 text-sm col-span-3">Nenhum jogo similar encontrado.</p>`;
+    }
+
+    checkHealth();
+    loadCatalog();
+  </script>
+</body>
+</html>
