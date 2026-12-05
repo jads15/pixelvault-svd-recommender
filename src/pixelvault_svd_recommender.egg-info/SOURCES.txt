@@ -1,0 +1,15 @@
+README.md
+pyproject.toml
+src/pixelvault_recommender/__init__.py
+src/pixelvault_recommender/api.py
+src/pixelvault_recommender/exceptions.py
+src/pixelvault_recommender/metrics.py
+src/pixelvault_recommender/preprocessing.py
+src/pixelvault_recommender/rawg_client.py
+src/pixelvault_recommender/recommender.py
+src/pixelvault_svd_recommender.egg-info/PKG-INFO
+src/pixelvault_svd_recommender.egg-info/SOURCES.txt
+src/pixelvault_svd_recommender.egg-info/dependency_links.txt
+src/pixelvault_svd_recommender.egg-info/requires.txt
+src/pixelvault_svd_recommender.egg-info/top_level.txt
+tests/test_recommender.py

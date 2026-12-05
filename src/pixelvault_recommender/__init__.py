@@ -13,11 +13,13 @@ from .exceptions import (
 )
 from .metrics import (
     cumulative_explained_variance,
+    explained_variance_curve,
     frobenius_relative_error,
-    long_tail_diversity,
-    overlap_at_k,
+    precision_at_k,
+    recall_at_k,
+    rmse,
 )
-from .preprocessing import FeaturePipeline
+from .preprocessing import FeaturePipeline, InteractionPreprocessor, PreprocessedInteractions
 from .rawg_client import RAWGClient
 from .recommender import SVDRecommender
 
@@ -27,12 +29,16 @@ __all__ = [
     "PreprocessingError",
     "ModelNotFittedError",
     "RAWGClient",
+    "InteractionPreprocessor",
     "FeaturePipeline",
+    "PreprocessedInteractions",
     "SVDRecommender",
+    "rmse",
+    "precision_at_k",
+    "recall_at_k",
+    "explained_variance_curve",
     "cumulative_explained_variance",
     "frobenius_relative_error",
-    "overlap_at_k",
-    "long_tail_diversity",
     "create_app",
 ]
 

@@ -7,7 +7,7 @@ name = "pixelvault-svd-recommender"
 version = "0.1.0"
 description = "Motor de recomendacao de jogos com SVD truncado sobre metadados RAWG"
 readme = "README.md"
-requires-python = ">=3.11"
+requires-python = ">=3.12"
 license = { text = "MIT" }
 authors = [
   { name = "Joao Antonio dos Santos da Silva" }
@@ -19,7 +19,8 @@ dependencies = [
   "python-dotenv>=1.0.1",
   "numpy>=2.1.0",
   "pandas>=2.2.0",
-  "pydantic>=2.10.0"
+  "pydantic>=2.10.0",
+  "matplotlib>=3.9.0"
 ]
 
 [project.optional-dependencies]

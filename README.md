@@ -3,79 +3,65 @@
 Autor: Joao Antonio dos Santos da Silva  
 Repositorio: git@github.com:jads15/pixelvault-svd-recommender.git
 
-Motor de recomendacao de jogos baseado em Decomposicao em Valores Singulares (SVD) truncada, aplicado sobre metadados da RAWG API, com foco em validacao espectral e consistencia semantica.
+Projeto de recomendacao colaborativa baseado em SVD truncado sobre interacoes usuario-jogo, com ingestao de metadados da RAWG, cache local, API REST em FastAPI e avaliacao experimental reproduzivel.
 
-## 1. Objetivo Tecnico
+## Arquitetura
 
-O projeto implementa um pipeline completo para:
+Camadas implementadas:
 
-1. Coletar e higienizar dados de jogos da RAWG API.
-2. Construir matriz de features numericas e multirrrotulo (generos/tags).
-3. Projetar itens em um espaco latente com SVD truncado.
-4. Gerar recomendacoes por similaridade e por perfil de usuario.
-5. Medir qualidade com metricas espectrais e de diversidade.
-6. Expor funcionalidades via API REST em FastAPI.
-
-## 2. Arquitetura
-
-Estrutura principal:
-
-- src/pixelvault_recommender/__init__.py
-- src/pixelvault_recommender/exceptions.py
+1. Ingestao e cache:
 - src/pixelvault_recommender/rawg_client.py
+- Cache em data/games_catalog.csv e data/user_ratings.csv
+- Session HTTP com backoff exponencial (0.25, 0.5, 1.0, 2.0s)
+- Gerador sintetico deterministico de ratings (seed controlada)
+- Mapeamentos bidirecionais user_to_idx, idx_to_user, game_to_idx, idx_to_game
+
+2. Pre-processamento:
 - src/pixelvault_recommender/preprocessing.py
+- Saneamento para np.float64
+- Substituicao de ±inf por NaN e descarte de entradas invalidas
+- Deduplicacao por (user_id, game_id)
+- Poda k-core minima (>=2 avaliacoes por usuario)
+- Centralizacao por usuario em Omega
+
+3. Motor analitico:
 - src/pixelvault_recommender/recommender.py
-- src/pixelvault_recommender/metrics.py
+- SVD truncado com numpy.linalg.svd(..., full_matrices=False)
+- Predicao com clipping no intervalo [0.5, 5.0]
+- Embeddings de item com Sigma_k * V_k^T
+- Similaridade de cosseno vetorizada
+
+4. API de servico:
 - src/pixelvault_recommender/api.py
+- Carregamento unico via lifespan
+- Endpoints de catalogo, similares, recomendacao por usuario e health
+- Tratamento semantico de cold start sem erro 500
 
-Componentes:
+5. Metricas:
+- src/pixelvault_recommender/metrics.py
+- rmse, precision_at_k, recall_at_k, explained_variance_curve
 
-1. RAWGClient: ingestao paginada com retries e exportacao CSV.
-2. FeaturePipeline: fit/transform sem vazamento e padronizacao Z-Score.
-3. SVDRecommender: fatoracao, embeddings L2-normalizados e recomendacao.
-4. Metrics: variancia explicada, erro de Frobenius, overlap semantico e long-tail.
-5. API FastAPI: ciclo de vida por lifespan, dependencia e handlers de excecao.
+## Formulacao matematica
 
-## 3. Modelo Matematico
+SVD da matriz centrada R:
 
-Seja X a matriz item-feature. A fatoracao SVD:
+R = U Sigma V^T
 
-X = U Sigma V^T
+Truncamento no posto k:
 
-Na versao truncada para k componentes:
+R_k = U_k Sigma_k V_k^T
 
-X_k = U_k Sigma_k V_k^T
+Predicao do rating:
+
+r_hat(u,j) = clip(mu_u + (U_k Sigma_k)_{u,:} dot (V_k^T)_{:,j}, r_min, r_max)
 
 Variancia explicada acumulada:
 
 E(k) = (sum_{i=1..k} sigma_i^2) / (sum_{i=1..r} sigma_i^2)
 
-Erro relativo de Frobenius:
+## Instalacao
 
-||X - X_k||_F / ||X||_F = sqrt(1 - E(k))
-
-Medidas semanticas adicionais:
-
-1. Overlap@K: sobreposicao de generos/tags entre referencia e recomendados.
-2. Long-Tail Diversity: proporcao de recomendacoes fora do Top-20 por popularidade.
-
-## 4. Hierarquia de Excecoes
-
-As excecoes customizadas do dominio estao em src/pixelvault_recommender/exceptions.py:
-
-- PixelVaultError: classe base.
-- RAWGClientError: erros de rede, limite de taxa e credencial.
-- PreprocessingError: schema invalido, colunas ausentes e matriz vazia.
-- ModelNotFittedError: inferencia/persistencia sem fit previo.
-
-## 5. Requisitos
-
-- Python 3.11+
-- Chave RAWG em variavel de ambiente RAWG_API_KEY
-
-## 6. Instalacao
-
-1. Criar e ativar ambiente virtual:
+1. Criar ambiente virtual:
 
 ```bash
 python -m venv .venv
@@ -88,73 +74,126 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-3. Configurar ambiente:
+3. Configurar chave (opcional quando cache local ja existe):
 
 ```bash
 cp .env.example .env
 # editar .env e preencher RAWG_API_KEY
 ```
 
-## 7. Execucao da API
-
-Subir servidor de desenvolvimento:
+## Executar API
 
 ```bash
-uvicorn pixelvault_recommender.api:create_app --factory --reload --app-dir src
+uvicorn pixelvault_recommender.api:create_app --factory --app-dir src --reload
 ```
 
-Base URL local: http://127.0.0.1:8000
+## Contratos REST
 
-## 8. Exemplos de Requisicoes curl
+1. GET /games?platform=&genre=&limit=20
+2. GET /recommend/similar/{game_id}?top_n=5&min_sim=0.0
+3. GET /recommend/user/{user_id}?top_n=5&exclude_played=true
+4. GET /health
 
-Healthcheck:
+### Exemplos curl
 
 ```bash
-curl -sS http://127.0.0.1:8000/health
+curl -sS "http://127.0.0.1:8000/games?limit=2"
 ```
 
-Exemplo de endpoint de recomendacao por item (contrato proposto):
+Resposta JSON de exemplo:
+
+```json
+[
+  {
+    "id": 3498,
+    "title": "Grand Theft Auto V",
+    "rating": 4.47,
+    "metacritic": 97,
+    "background_image": "https://media.rawg.io/...jpg"
+  },
+  {
+    "id": 3328,
+    "title": "The Witcher 3: Wild Hunt",
+    "rating": 4.66,
+    "metacritic": 92,
+    "background_image": "https://media.rawg.io/...jpg"
+  }
+]
+```
 
 ```bash
-curl -sS "http://127.0.0.1:8000/v1/recommendations/similar?item_id=3498&top_k=10"
+curl -sS "http://127.0.0.1:8000/recommend/similar/3498?top_n=3&min_sim=0.2"
 ```
 
-Exemplo de recomendacao por perfil (contrato proposto):
+Resposta JSON de exemplo:
+
+```json
+[
+  {"game_id": 3328, "cosine_similarity": 0.8121},
+  {"game_id": 4200, "cosine_similarity": 0.7844},
+  {"game_id": 5679, "cosine_similarity": 0.7410}
+]
+```
 
 ```bash
-curl -sS -X POST "http://127.0.0.1:8000/v1/recommendations/profile" \
-  -H "Content-Type: application/json" \
-  -d '{"liked_item_ids":[3498,4200,5679],"top_k":10}'
+curl -sS "http://127.0.0.1:8000/recommend/user/12?top_n=3&exclude_played=true"
 ```
 
-Exemplo de ingestao RAWG (contrato proposto):
+Resposta JSON de exemplo:
+
+```json
+[
+  {
+    "game_id": 5679,
+    "predicted_rating": 4.92,
+    "title": "The Elder Scrolls V: Skyrim",
+    "rating": 4.42,
+    "metacritic": 94,
+    "background_image": "https://media.rawg.io/...jpg"
+  }
+]
+```
 
 ```bash
-curl -sS -X POST "http://127.0.0.1:8000/v1/ingestion/rawg" \
-  -H "Content-Type: application/json" \
-  -d '{"page_size":40,"max_pages":25}'
+curl -sS "http://127.0.0.1:8000/health"
 ```
 
-## 9. Qualidade e Testes
+Resposta JSON de exemplo:
 
-Executar testes:
+```json
+{
+  "status": "ok",
+  "dimensions": "250x180",
+  "sparsity_rate": 0.92,
+  "active_k": 20,
+  "explained_variance": 0.71
+}
+```
+
+## Avaliacao experimental
+
+Notebook:
+- notebooks/evaluation_svd.ipynb
+
+Comparacao para k em {2, 5, 10, 20}:
+
+| k  | RMSE (test) | Precision@5 | Recall@5 | Explained Variance |
+|----|-------------|-------------|----------|--------------------|
+| 2  | a medir     | a medir     | a medir  | a medir            |
+| 5  | a medir     | a medir     | a medir  | a medir            |
+| 10 | a medir     | a medir     | a medir  | a medir            |
+| 20 | a medir     | a medir     | a medir  | a medir            |
+
+## Testes
 
 ```bash
-pytest -q
+pytest -v
 ```
 
-Coberturas minimas recomendadas:
+Cobertura validada na suite:
 
-1. Ortogonalidade de vetores singulares.
-2. Simetria de similaridade de cosseno.
-3. Tratamento de NaN no pipeline.
-4. Cenarios de cold start.
-5. Disparo das excecoes customizadas.
-
-## 10. Proximos Passos
-
-1. Implementar integracao completa com RAWGClient (retry exponencial + paginacao).
-2. Finalizar FeaturePipeline com codificacao multirrrotulo generos/tags.
-3. Implementar persistencia de artefatos npz e carga robusta no SVDRecommender.
-4. Adicionar handlers de excecao e schemas Pydantic v2 na API.
-5. Criar notebook de avaliacao para k em {2, 5, 10, 20, 40}.
+1. Ortogonalidade U_k^T U_k ~= I_k e V_k^T V_k ~= I_k
+2. Simetria de cosseno e diagonal igual a 1
+3. Resiliencia a NaN e Inf no pre-processamento
+4. Cold start sem excecao 500
+5. Excecoes customizadas de dominio
